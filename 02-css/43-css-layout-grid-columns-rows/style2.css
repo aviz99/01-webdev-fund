@@ -1,0 +1,58 @@
+/* CSS Layouting Grid Systems */
+/* Grid System adalah sistem layout berbentuk grid dalam 2 dimensi ( baris & kolom ) */
+/* Grid Inspectors */
+/* Terminologi CSS Grid Systems */
+/* Grid Container = Element pembungkus grid atau parent-nya */
+/* Grid Item = Element isinya atau element child dari Grid Container */
+/* Grid Line = Garis Horizontal & Garis Vertikal yang memisahkan grid menjadi beberapa bagian dan ditandai dengan angka. */
+/* Jumlah line lebih dari 1 daripada jumlah kolom & baris nya */
+/* Grid Cell = Perpotongan / pertemuan antara baris dan kolom didalam grid ( kotak item nya ). */
+/* Grid Area = Kumpulan lebih dari satu grid cell yang membentuk kotak ( kotak item nya lebih dari 1 ). */
+/* Grid Track = Ukuran / jarak antara 2 grid line, bisa horizontal (kolom) atau vertikal (baris) ( Ukuran Cell ). */
+/* Grid Gap = Jarak antar grid track / cell (cell spacing atau margin nya grid). */
+
+/* Grid Columns & Rows Part 1 */
+/* grid-template-columns memungkinkan kita untuk menentukan jumlah kolom pada grid */
+/* grid-template-rows memungkinkan kita untuk menentukan jumlah baris pada grid */
+/* grid-template-columns: ukuran-kolom-1 ukuran-kolom-2 ukuran-kolom-3 | line-name track-size ...; */
+/* grid-template-rows: ukuran-baris-1 ukuran-baris-2 ukuran-baris-3 | line-name track-size ...; */
+/* satuan nya px, %, auto atau fr ( fraction ) */
+/* line-name = nama yang bisa diberikan oleh track */
+
+/* Explicit & Implicit Grid Part 2 */
+/* Explicit Grid = Grid yang sudah kita tentukan ukuran kolom dan barisnya. */
+/* Implicit Grid = Grid nya sudah ditentukan oleh browser ukuran kolom dan barisnya yang kita tidak tentukan. */
+/* grid-auto-columns untuk mengatur implicit ukuran kolom grid */
+/* grid-auto-rows untuk mengatur implicit ukuran baris grid */
+/* grid-auto-columns: track-size; */
+/* grid-auto-rows: track-size; */
+/* grid-auto-flow untuk mengatur penempatan item / cell pada grid track termasuk yang ditulis secara implicit */
+/* grid-auto-flow: row | column | row dense | column dense; */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #ddd;
+}
+
+.container {
+    width: 60%;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: 100px 50px;
+    /* grid-template-rows: 50px 100px 150px; */
+    /* grid-auto-rows: 200px; */
+    grid-template-rows: 50px 30px;
+    grid-auto-flow: column;
+}
+
+.item {
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.item:nth-child(even) {
+    background-color: yellow;
+}

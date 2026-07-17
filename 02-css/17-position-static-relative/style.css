@@ -1,0 +1,21 @@
+/* Properti Position memungkinkan kita untuk mengatur, memindahkan posisi sebuah elemen tanpa harus mempengaruhi elemen lainnya */
+
+div {
+    width: 200px;
+    height: 200px;
+}
+
+.satu {
+    background-color: green;
+}
+
+.dua {
+    background-color: violet;
+    position: relative;
+    top: 10px;
+    left: 20px;
+}
+
+.tiga {
+    background-color: gold;
+}

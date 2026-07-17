@@ -1,0 +1,40 @@
+/* padding: atas-kanan-kiri-bawah */
+/* padding: atas-bawah kiri-kanan */
+/* padding: atas kiri-kanan bawah */
+/* padding: atas kanan bawah kiri */
+/* padding tidak memiliki value minus atau negatif */
+/* padding tidak memiliki value auto */
+/* padding menambah ukuran elemen */
+/* padding bisa mempengaruhi ukuran dimensi suatu elemen */
+/* border: width style color */
+/* border menambah ukuran elemen */
+/* border bisa mempengaruhi ukuran dimensi suatu elemen */
+/* box-sizing berfungsi untuk menyesuaikan ukuran elemen yang kita tentukan walaupun sudah memberikan properti padding dan border */
+
+/* div {
+    width: 200px;
+    height: 200px;
+    background-color: orange;
+    margin: 20px auto; */
+    /* padding: 10px 20px 30px 40px; */
+    /* padding: 50px;
+    border: 5px solid black;
+} */
+
+div {
+    width: 600px;
+    margin: 10px auto;
+    box-sizing: border-box;
+}
+
+.satu {
+    background-color: lightblue;
+    padding: 10px;
+    border: 15px solid red;
+}
+
+.dua {
+    background-color: lightgreen;
+    padding: 30px;
+    border: 10px dashed orange;
+}

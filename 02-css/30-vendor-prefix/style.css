@@ -1,0 +1,18 @@
+/* Vendor Prefixes sintaks khusus yang harus ditambahkan untuk beberapa property CSS3 */
+/* sintaks spesifik untuk tiap - tiap browser atau vendor */
+/* prefix = awalan */
+/* vendor - browser */
+/* karena tidak semua browser support CSS3 */
+/* -webkit- untuk chrome, safari, opera versi terbaru */
+/* -moz- untuk firefox */
+/* -ms- untuk internet explorer */
+/* -o- untuk opera versi terdahulu */
+/* property CSS3 yang harus menggunakan vendor prefixes */
+body {
+    text-align: center;
+}
+
+img {
+    -webkit-filter: grayscale(100%);
+    filter: grayscale(100%);
+}

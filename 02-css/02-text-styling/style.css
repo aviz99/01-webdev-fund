@@ -1,0 +1,22 @@
+/* Ini adalah komentar */
+/* Belajar mengenal CSS Text Styling */
+h1 {
+    font-size: 150px;
+    /* color: gold; */
+    /* color: #123321; */
+    color: rgb(11, 225, 101);
+    /* text-decoration: line-through; */
+    text-transform: lowercase;
+}
+
+p {
+    /* text-align: justify; */
+    text-indent: 100px;
+    text-transform: capitalize;
+    /* letter-spacing: 5px; */
+    word-spacing: 10px;
+}
+
+a {
+    text-decoration: none;
+}

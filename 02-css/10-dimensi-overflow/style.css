@@ -1,0 +1,19 @@
+/* unit satuan dimensi width & height : px, %, em, rem */
+/* value overflow : visible, auto, hidden, scroll */
+/* .satu {
+    width: 200px;
+    height: 200px;
+    background-color: pink;
+}
+
+.dua {
+    width: 120%;
+    background-color: lightblue;
+} */
+
+div {
+    width: 200px;
+    height: 200px;
+    background-color: pink;
+    overflow: scroll;
+}

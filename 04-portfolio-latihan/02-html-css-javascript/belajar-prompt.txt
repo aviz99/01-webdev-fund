@@ -1,0 +1,9 @@
+Saya ingin membuat landing page profesional untuk aplikasi B2B bernama AndalAI. Kami menyediakan cara bagi bisnis untuk mencari dokumen mereka dan mengobrol dengan mereka melalui metode yang aman.
+
+Gaya halaman harus bersih, warna utama oranye, dengan font judul yang tebal dan profesional.
+
+Buat PRD (Product Requirements Document) untuk landing page ini.
+
+Ubah Hero Section untuk menampilkan demo UI-nya, yang seharusnya menampilkan obrolan dengan respons berupa dokumen beserta kutipannya. Tampilannya harus bersih tanpa Window Bar. Harus menyatu dengan mulus di Hero Section, di sisi kanan dan sisi kiri harus berupa judul utama.
+
+Saya ingin membuat website landing page professional untuk portfolio profile saya yang bernama Ali Havizni. 

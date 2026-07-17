@@ -1,0 +1,36 @@
+/* CSS Layouting Grid Systems - Grid Template Area & Grid Gap */
+/* grid-template-area adalah sebuah properi Grid CSS untuk mendefinisikan sbuah grid template menggunakan nama dari area yang ditulis pada property grid-area pada item. */
+/* grid-template-areas: "nama-area" | none | "."
+                        "nama-area nama-area"; */
+/* grid-template adalah shorthand dari grid-template-rows, grid-template-columns & grid-template-areas */
+/* grid-template: grid-template-rows | grid-template-areas / grid-template-columns; */
+html,
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #ddd;
+}
+
+.container {
+    width: 60%;
+    margin: 50px auto;
+    display: grid;
+    /* grid-template-rows: [baris1-mulai] 50px
+                        [baris1-akhir baris2-mulai] 50px [baris2-akhir];
+    grid-template-columns: 1fr 2fr 3fr;
+    grid-template-areas: "header header header"
+                         "footer footer footer"; */
+    grid-template: [baris1-mulai] "header header header" 50px [baris1-akhir baris2-mulai] "footer footer footer" 100px [baris2-akhir] / 1fr 2fr 3fr;
+}
+
+.items {
+    background-color: rgb(255, 255, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.items:nth-child(even) {
+    background-color: green;
+}

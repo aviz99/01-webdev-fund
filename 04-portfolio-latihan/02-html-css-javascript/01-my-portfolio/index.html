@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Rivera | Creative Developer & UI Designer</title>
+  <meta name="description" content="Portfolio of Alex Rivera, a creative front-end developer and UI/UX designer specializing in modern, minimalist digital experiences.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="custom-cursor-follower" id="custom-cursor-follower"></div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="container nav-container">
+      <a href="#home" class="logo clickable">ALEX.R</a>
+      
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link clickable active">Home</a>
+        <a href="#about" class="nav-link clickable">About</a>
+        <a href="#projects" class="nav-link clickable">Projects</a>
+        <a href="#contact" class="nav-link clickable">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle clickable" id="theme-toggle" aria-label="Toggle Theme">
+          <svg class="moon-icon" viewBox="0 0 24 24">
+            <path d="M12 3c.132 0 .263 0 .393.007a7.5 7.5 0 0 0 7.92 12.446A9 9 0 1 1 12 3zm0 2a7 7 0 1 0 5.48 11.39A9.5 9.5 0 0 1 12.5 5H12z"/>
+          </svg>
+          <svg class="sun-icon" viewBox="0 0 24 24">
+            <path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12zm0-2a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM11 1h2v3h-2V1zm0 19h2v3h-2v-3zM3.515 4.929l1.414-1.414 2.122 2.122-1.414 1.414-2.122-2.122zm12.02 12.02l1.415-1.414 2.12 2.12-1.413 1.415-2.123-2.121zM1 11h3v2H1v-2zm19 0h3v2h-3v-2zM3.515 19.071l2.122-2.122 1.414 1.414-2.122 2.122-1.414-1.414zm12.02-12.02l2.123-2.123 1.414 1.414-2.122 2.122-1.415-1.413z"/>
+          </svg>
+        </button>
+
+        <button class="menu-toggle clickable" id="menu-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="section hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <span class="hero-tag">Creative Developer & UI Designer</span>
+        <h1 class="hero-title">Crafting digital experiences with <span class="accent-text">purpose.</span></h1>
+        <p class="hero-description">Hi, I'm Alex. I build high-performance, minimalist web interfaces that seamlessly merge layout design aesthetics with robust frontend engineering.</p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary clickable">View Projects</a>
+          <a href="#contact" class="btn clickable">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper reveal delay-1">
+        <img src="avatar.png" alt="Alex Rivera" class="hero-image">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-header reveal">
+        <span class="section-tag">01 / ABOUT ME</span>
+        <h2 class="section-title">Behind<br>the screen.</h2>
+      </div>
+      <div class="about-content">
+        <p class="about-text reveal delay-1">I believe that good design is invisible. It should feel intuitive, effortless, and serve the content first. With over 4 years of experience, I bridge the gap between creative visual layouts and clean coding standards, writing semantic code that performs exceptionally on all screens.</p>
+        
+        <div class="timeline reveal delay-2">
+          <div class="timeline-item">
+            <div class="timeline-date">2024 - Present</div>
+            <div class="timeline-title">Lead Front-End Developer</div>
+            <div class="timeline-company">Nexus Studio</div>
+            <p class="timeline-desc">Leading UI architecture and development of scalable web applications using modern Javascript ecosystems. Collaboration with designers to implement pixel-perfect user flows.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">2022 - 2024</div>
+            <div class="timeline-title">UI/UX Engineer</div>
+            <div class="timeline-company">Horizon Lab</div>
+            <p class="timeline-desc">Created design systems, interactive prototypes, and designed smooth interactive animations for premium client websites.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">2020 - 2022</div>
+            <div class="timeline-title">Front-End Developer</div>
+            <div class="timeline-company">Peak Creative</div>
+            <p class="timeline-desc">Developed responsive websites and web layouts. Focused heavily on writing optimized, cross-browser compatible semantic code.</p>
+          </div>
+        </div>
+
+        <div class="skills-section reveal delay-3">
+          <h3 style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem;">Core Expertise</h3>
+          <div class="skills-container">
+            <span class="skill-badge clickable">HTML5 & CSS3</span>
+            <span class="skill-badge clickable">JavaScript (ES6+)</span>
+            <span class="skill-badge clickable">React.js</span>
+            <span class="skill-badge clickable">Next.js</span>
+            <span class="skill-badge clickable">UI/UX Design</span>
+            <span class="skill-badge clickable">Figma</span>
+            <span class="skill-badge clickable">Animations (GSAP)</span>
+            <span class="skill-badge clickable">CSS Grid & Flexbox</span>
+            <span class="skill-badge clickable">Git / GitHub</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="projects-header-wrapper reveal">
+        <div>
+          <span class="section-tag">02 / SELECTED WORK</span>
+          <h2 class="section-title">Featured projects.</h2>
+        </div>
+        <div class="filter-menu" id="filter-menu">
+          <button class="filter-btn active clickable" data-filter="all">All</button>
+          <button class="filter-btn clickable" data-filter="development">Development</button>
+          <button class="filter-btn clickable" data-filter="design">Design</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card reveal" data-category="development">
+          <div class="project-image-wrapper">
+            <img src="project_web.png" alt="Pulse Analytics Dashboard" class="project-image">
+          </div>
+          <div class="project-info">
+            <span class="project-category">Development</span>
+            <h3 class="project-title">Pulse Analytics Dashboard</h3>
+            <p class="project-desc">A high-performance web dashboard displaying real-time data metrics, clean visualization charts, and customizable layout themes.</p>
+            <div class="project-tags">
+              <span class="project-tag">React</span>
+              <span class="project-tag">D3.js</span>
+              <span class="project-tag">CSS Grid</span>
+            </div>
+            <a href="#" class="project-link accent-text clickable">
+              View Project 
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 13L13 1M13 1H4M13 1V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal delay-1" data-category="design">
+          <div class="project-image-wrapper">
+            <img src="project_mobile.png" alt="Vibe Music App" class="project-image">
+          </div>
+          <div class="project-info">
+            <span class="project-category">Design</span>
+            <h3 class="project-title">Vibe Music App UI</h3>
+            <p class="project-desc">A minimalist user interface layout designed for modern audio streaming, featuring glassmorphism elements and dark aesthetic styling.</p>
+            <div class="project-tags">
+              <span class="project-tag">Figma</span>
+              <span class="project-tag">UI/UX</span>
+              <span class="project-tag">Visual Design</span>
+            </div>
+            <a href="#" class="project-link accent-text clickable">
+              View Case Study 
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 13L13 1M13 1H4M13 1V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal delay-2" data-category="design">
+          <div class="project-image-wrapper">
+            <img src="project_brand.png" alt="Morphic Brand System" class="project-image">
+          </div>
+          <div class="project-info">
+            <span class="project-category">Design</span>
+            <h3 class="project-title">Morphic Brand Design</h3>
+            <p class="project-desc">A complete geometric branding identity system, typography specifications, and visual guidelines created for a premium software firm.</p>
+            <div class="project-tags">
+              <span class="project-tag">Branding</span>
+              <span class="project-tag">Typography</span>
+              <span class="project-tag">Identity</span>
+            </div>
+            <a href="#" class="project-link accent-text clickable">
+              View Assets 
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 13L13 1M13 1H4M13 1V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="section-tag">03 / COLLABORATION</span>
+        <h2 class="section-title">Let's create<br>together.</h2>
+        <p class="about-text" style="margin-top: 1.5rem; margin-bottom: 0;">Have a project in mind or want to collaborate? Reach out to me via email or through the form, and let's turn your ideas into a reality.</p>
+        
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-label">Email Me</div>
+              <a href="mailto:hello@alexrivera.com" class="contact-value clickable">hello@alexrivera.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-label">Location</div>
+              <div class="contact-value">Jakarta, Indonesia</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="#" class="social-link clickable" aria-label="GitHub">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
+            </svg>
+          </a>
+          <a href="#" class="social-link clickable" aria-label="LinkedIn">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+            </svg>
+          </a>
+          <a href="#" class="social-link clickable" aria-label="Twitter">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <form class="contact-form reveal delay-1" id="contact-form" novalidate>
+        <div class="form-group">
+          <input type="text" id="name" class="form-input clickable" placeholder=" " required>
+          <label for="name" class="form-label">Full Name</label>
+        </div>
+
+        <div class="form-group">
+          <input type="email" id="email" class="form-input clickable" placeholder=" " required>
+          <label for="email" class="form-label">Email Address</label>
+        </div>
+
+        <div class="form-group">
+          <input type="text" id="subject" class="form-input clickable" placeholder=" ">
+          <label for="subject" class="form-label">Subject</label>
+        </div>
+
+        <div class="form-group">
+          <textarea id="message" class="form-input form-textarea clickable" placeholder=" " required></textarea>
+          <label for="message" class="form-label">Message</label>
+        </div>
+
+        <div class="form-status" id="form-status"></div>
+
+        <button type="submit" class="btn btn-primary clickable">
+          Send Message
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-container">
+      <div class="logo">ALEX.R</div>
+      <div class="copyright">&copy; 2026 Alex Rivera. Built with clean code & minimalism.</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

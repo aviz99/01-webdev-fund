@@ -1,0 +1,62 @@
+/* Float adalah sebuah properti CSS yang digunakan untuk mengatur sebuah elemen dan elemen tersebut akan berada di sebelah kanan atau kiri dari sebuah parent pembungkusnya */
+
+/* Properti float bisa digunakan untuk : 
+text wrapping, image gallery, multi-column layout dll */
+
+/* Jika sebuah elemen html atau css diberikan properti float maka elemen tersebut akan keluar dari flow atau out-of-flow sehingga container nya menganggap tidak ada kotak atau elemen html didalamnya */
+
+/* Menghapus atau menghentikan properti float : overflow, div kosong dan micro clearfix */
+
+/* Properti clear digunakan untuk membersihkan atau menghentikan float */
+
+/* value clear yaitu left, right & both */
+
+.container {
+    width: 800px;
+    border: 3px solid gold;
+    margin: auto;
+    padding: 5px;
+}
+
+/* multi-column layout float awal */
+.kiri {
+    width: 150px;
+    height: 500px;
+    background-color: salmon;
+    float: left;
+}
+
+.tengah {
+    width: 500px;
+    height: 500px;
+    background-color: royalblue;
+    float: left;
+}
+
+.kanan {
+    width: 150px;
+    height: 500px;
+    background-color: green;
+    float: left;
+}
+
+/* menggunakan div kosong dan clear awal */
+/* .clear {
+    clear: both;
+} */
+/* menggunakan div kosong dan clear akhir */
+
+/* menggunakan micro clearfix awal */
+ 
+.cf::before,
+.cf::after {
+    content: " ";
+    display: table;
+}
+
+.cf::after {
+    clear: both;
+}
+
+/* menggunakan micro clearfix akhir */
+/* multi-column layout float akhir */

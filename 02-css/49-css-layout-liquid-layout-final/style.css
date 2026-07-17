@@ -1,0 +1,53 @@
+body {
+    width: 90%;
+    margin: 0 auto;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+.header {
+    text-align: center;
+}
+
+#content {
+    overflow: auto;
+}
+
+#nav, #feature, #footer {
+    background-color: burlywood;
+    margin: 1%;
+    padding: 10px;
+    text-align: center;
+}
+
+.column1,
+.column2,
+.column3 {
+    background-color: burlywood;
+    width: 30%;
+    margin-right: 1.5%;
+    margin-left: 1.5%;
+    padding: 0.66%;
+    float: left;
+}
+
+.column1 {
+    margin-left: 0;
+}
+
+.column3 {
+    margin-right: 0;
+}
+
+#content h3 {
+    text-align: center;
+}
+
+#feature img {
+    width: 30%;
+}
+
+li {
+    display: inline;
+    padding: 5px;
+}

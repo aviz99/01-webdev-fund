@@ -1,0 +1,40 @@
+/* CSS Layouting Grid System - Special Keywords & Functions */
+/* repeat() untuk menentukan grid track yang berulang */
+/* grid-template-columns: repeat(berapa-kolom, ukurannya-mau-berapa); */
+/* min-content & max-content untuk menentukan seberapa besar ukuran grid track berdasarkan content pada sebuah items */
+/* grid-template-columns: min-content | max-content; */
+/* auto-fill & auto-fit untuk menentukan jumlah item untuk berada pada grid track */
+/* biasa nya digunakan didalam nilai repeat() */
+/* grid-template-columns: repeat(auto-fit | auto-fill, 150px); */
+/* minmax() untuk menentukan ukuran minimal dan maksimal dari grid track  */
+/* grid-template-columns: minmax(ukuran-minimal, ukuran-maksimal); */
+html, body {
+    padding: 0;
+    margin: 0;
+    background-color: #ddd;
+}
+
+.container {
+    width: 60%;
+    margin: 50px auto;
+    /* border: 5px solid blue; */
+    display: grid;
+    /* grid-template-columns: repeat(9, 1fr); */
+    /* grid-template-columns: repeat(4, 1fr) repeat(5, 1.5fr); */
+    /* grid-template-columns: 1fr min-content 1fr; */
+    /* grid-template-columns: 1fr max-content 1fr; */
+    /* grid-template-columns: repeat(auto-fill, 100px); */
+    /* grid-template-columns: repeat(auto-fit, 100px); */
+    grid-template-columns: 1fr minmax(100px, 300px) 1fr;
+}
+
+.item {
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.item:nth-child(even) {
+    background-color: yellow;
+}

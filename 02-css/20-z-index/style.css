@@ -1,0 +1,25 @@
+/* z-index digunakan untuk mengatur tumpukan elemen elemen yang dibelakang menjadi kedepan khusus elemen elemen yang non-static */
+
+div {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+}
+
+.satu {
+    background-color: salmon;
+    z-index: 1;
+}
+
+.dua {
+    background-color: lightblue;
+    top: 100px;
+    left: 100px;
+    z-index: 2;
+}
+
+.tiga {
+    background-color: yellow;
+    top: 200px;
+    left: 200px;
+}

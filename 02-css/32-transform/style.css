@@ -1,0 +1,38 @@
+/* Transform adalah property CSS3 yang memungkinkan kita untuk memanipulasi format visual dari elemen HTML */
+/* format visual bisa bentuk, ukuran, posisi dll */
+/* transform ini ada 2 jenis yaitu 2D & 3D */
+/* transform: fungsi */
+/* value transform */
+/* scale(angka), scaleX(angka), scaleY(angka) */
+/* rotate(deg), rotateX(deg), rotateY(deg) */
+/* skew(deg), skewX(deg), skewY(deg) */
+/* translate(px), translateX(px), translateY(px) */
+/* translate untuk merubah posisi dari sebuah elemen */
+
+p {
+    font-size: 20px;
+    text-align: center;
+}
+
+.kotak {
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+    margin: 50px auto 0;
+    transition: 1s;
+}
+
+.kotak:hover {
+    /* transform: scale(1.5, 2); */
+    /* transform: scaleX(1.5) scaleY(3); */
+    /* transform: rotate(-45deg); */
+    /* transform: rotateX(180deg); */
+    /* transform: rotateY(180deg); */
+    /* transform: rotate(180deg) rotateX(180deg) rotateY(180deg); */
+    /* transform: skew(30deg); */
+    /* transform: skewX(30deg); */
+    /* transform: skewY(-30deg); */
+    /* transform: translate(50px, 100px); */
+    /* transform: translateX(50px) translateY(180px); */
+    transform: scale(3) rotate(360deg);
+}

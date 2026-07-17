@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS3 - Latihan 4 Lightbox Gallery</title>
+    <link rel="stylesheet" href="css/resets.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <h1>My Bini</h1>
+
+    <div class="container">
+        <ul class="gallery">
+            <li>
+                <a href="#ada-wong">
+                    <img src="img/thumbnails/adawong-thumb.png" alt="Ada Wong">
+                    <span>Ada Wong</span>
+                </a>
+
+                <div class="overlay" id="ada-wong">
+                    <a href="" class="close">x close</a>
+                    <a href="#tifa-lockhart" class="prev">prev</a>
+                    <img src="img/fullsize/adawong-fullsize.png" alt="Ada Wong">
+                    <a href="#eve" class="next">next</a>
+                </div>
+            </li>
+            <li>
+                <a href="#eve">
+                    <img src="img/thumbnails/eve-thumb.png" alt="Eve">
+                    <span>Eve</span>
+                </a>
+
+                <div class="overlay" id="eve">
+                    <a href="" class="close">x close</a>
+                    <a href="#ada-wong" class="prev">prev</a>
+                    <img src="img/fullsize/eve-fullsize.png" alt="Eve">
+                    <a href="#reina-mishima" class="next">next</a>
+                </div>
+            </li>
+            <li>
+                <a href="#reina-mishima">
+                    <img src="img/thumbnails/reina-thumb.png" alt="Reina Mishima">
+                    <span>Reina Mishima</span>
+                </a>
+
+                <div class="overlay" id="reina-mishima">
+                    <a href="" class="close">x close</a>
+                    <a href="#eve" class="prev">prev</a>
+                    <img src="img/fullsize/reina-fullsize.png" alt="Reina Mishima">
+                    <a href="#tifa-lockhart" class="next">next</a>
+                </div>
+            </li>
+            <li>
+                <a href="#tifa-lockhart">
+                    <img src="img/thumbnails/tifa-thumb.png" alt="Tifa Lockhart">
+                    <span>Tifa Lockhart</span>
+                </a>
+
+                <div class="overlay" id="tifa-lockhart">
+                    <a href="" class="close">x close</a>
+                    <a href="#reina-mishima" class="prev">prev</a>
+                    <img src="img/fullsize/tifa-fullsize.png" alt="Tifa Lockhart">
+                    <a href="#ada-wong" class="next">next</a>
+                </div>
+            </li>
+            <div class="clear"></div>
+        </ul>
+    </div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+/* Gradients adalah teknik memberikan warna pada CSS dengan melakukan secara gradasi atau penggabungan antara 2 warna secara transisi */
+/* Linear Gradient memberikan gradasi warna secara lurus */
+/* Radial Gradient memberikan gradasi warna secara melingkar */
+/* Linear Gradient & Radial Gradient bukan properti CSS3 melainkan sebuah value untuk background-image */
+/* background-image: radial-gradient(warna-awal, warna-akhir); */
+/* multiple-color */
+/* background-image: radial-gradient(warna-1, warna-2, ... , warna-n); */
+/* background: radial-gradient(warna-1, warna-2, ... , warna-n); */
+/* background: radial-gradient(tipe jangkauan at posisi-y posisi-x, warna-awal, warna-akhir); */
+/* background: radial-gradient(tipe jangkauan at posisi-y posisi-x, warna-1, warna-2, ... , warna-n); */
+/* jangkauan adalah jarak dari pusat gradient ke sisi terluar-nya */
+/* closest-corner = sudut terdekat */
+/* closest-side = sisi terdekat */
+/* farthest-corner = sudut terjauh */
+/* farthest-side = sisi terjauh */
+/* radial-gradient type : ellipse & circle */
+/* posisi-y top, center, bottom dan px */
+/* posisi-x left, center, right dan px */
+
+div {
+    width: 600px;
+    height: 300px;
+    margin: 50px auto;
+    /* background-image: radial-gradient(red, orange, green); */
+    /* background-image: radial-gradient(red 10%, orange 20%, green 80%); */
+    /* background-image: radial-gradient(ellipse, red, orange, green); */
+    /* background-image: radial-gradient(circle, red, orange, green); */
+    /* background-image: radial-gradient(circle closest-side, orange, green); */
+    /* background-image: radial-gradient(circle farthest-corner, orange, green); */
+    background-image: radial-gradient(circle farthest-corner at top left, orange, green);
+}

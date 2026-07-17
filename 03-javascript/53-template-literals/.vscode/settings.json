@@ -1,0 +1,5 @@
+{
+    "window.zoomLevel": 1,
+    "editor.fontSize": 16,
+    "emmet.includeLanguages": {"javascript": "html"}
+}

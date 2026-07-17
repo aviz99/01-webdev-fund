@@ -1,0 +1,20 @@
+[
+    {
+        "nama": "Jatnika Haryadi",
+        "nrp": "201001001",
+        "email": "jatnika@gmail.com",
+        "jurusan": "Teknik Informatika"
+    },
+    {
+        "nama": "Prita Palupiningsih Handayani",
+        "nrp": "201102002",
+        "email": "prita@gmail.com",
+        "jurusan": "Farmasi"
+    },
+    {
+        "nama": "Dine Putri",
+        "nrp": "201203003",
+        "email": "dine@gmail.com",
+        "jurusan": "Kebidanan" 
+    }
+]

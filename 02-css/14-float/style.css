@@ -1,0 +1,75 @@
+/* Float adalah sebuah properti CSS yang digunakan untuk mengatur sebuah elemen dan elemen tersebut akan berada di sebelah kanan atau kiri dari sebuah parent pembungkusnya */
+
+/* Properti float bisa digunakan untuk : 
+text wrapping, image gallery, multi-column layout dll */
+
+/* Jika sebuah elemen html atau css diberikan properti float maka elemen tersebut akan keluar dari flow atau out-of-flow sehingga container nya menganggap tidak ada kotak atau elemen html didalamnya */
+
+.container {
+    /* width: 600px; */
+    width: 800px;
+    border: 3px solid gold;
+    margin: auto;
+    padding: 5px;
+}
+
+/* .satu, .dua, .tiga {
+    width: 100px;
+    height: 100px;
+}
+
+.satu {
+    background-color: royalblue;
+}
+
+.dua {
+    background-color: lightgreen;
+}
+
+.tiga {
+    background-color: red;
+} */
+
+/* text wrapping float awal */
+/* img {
+    float: right;
+    margin: 5px;
+} */
+/* text wrapping float akhir */
+
+/* image gallery float awal */
+/* .kotak {
+    width: 80px;
+    height: 80px;
+    background-color: brown;
+    color: white;
+    text-align: center;
+    line-height: 80px;
+    font-size: 30px;
+    margin: 2px;
+    float: right;
+} */
+/* image gallery float akhir */
+
+/* multi-column layout float awal */
+.kiri {
+    width: 150px;
+    height: 500px;
+    background-color: salmon;
+    float: left;
+}
+
+.tengah {
+    width: 500px;
+    height: 500px;
+    background-color: royalblue;
+    float: left;
+}
+
+.kanan {
+    width: 150px;
+    height: 500px;
+    background-color: green;
+    float: left;
+}
+/* multi-column layout float akhir */

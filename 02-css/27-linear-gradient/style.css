@@ -1,0 +1,28 @@
+/* Gradients adalah teknik memberikan warna pada CSS dengan melakukan secara gradasi atau penggabungan antara 2 warna secara transisi */
+/* Linear Gradient memberikan gradasi warna secara lurus */
+/* Radial Gradient memberikan gradasi warna secara melingkar */
+/* Linear Gradient bukan properti CSS3 melainkan sebuah value untuk background-image */
+/* background-image: linear-gradient(warna-awal, warna-akhir); */
+/* multiple-color */
+/* background-image: linear-gradient(warna-1, warna-2, ... , warna-n); */
+/* background: linear-gradient(warna-1, warna-2, ... , warna-n); */
+/* background: linear-gradient(sudut | arah, warna-awal, warna-akhir); */
+/* background: linear-gradient(sudut | arah, warna-1, warna-2, ... , warna-n); */
+/* to bottom = dari atas ke bawah */
+/* to top = dari bawah ke atas */
+/* to left = dari kanan ke kiri */
+/* to right = dari kiri ke kanan */
+/* to left top */
+/* to left bottom */
+/* to right top */
+/* to right bottom */
+/* color stop */
+
+div {
+    width: 600px;
+    height: 300px;
+    margin: 50px auto;
+    /* background-image: linear-gradient(45deg, red, green, orange, rgba(255, 255, 0, 1)); */
+    /* background-image: linear-gradient(to right bottom, red, green, orange, rgba(255, 255, 0, 1)); */
+    background-image: linear-gradient(to right, red 63%, green 80%, orange, rgba(255, 255, 0, 1));
+}

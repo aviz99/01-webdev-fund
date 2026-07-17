@@ -1,0 +1,66 @@
+/* Animation adalah property CSS3 yang memungkinkan kita memberikan efek animasi dan bisa memberikan beberapa atau banyak keadaan. */
+/* keadaan dalam animation bisa disebut KEYFRAME */
+/* @keyframes name/nama-animation {
+      from {
+        property-css
+     } 
+        
+     to {
+        property-css
+     }
+}*/
+
+/* @keyframes name/nama-animation {
+      0% {
+        property-css
+     }
+
+      20% {
+        property-css
+     }
+
+      40% {
+        property-css
+     }
+
+     ...
+        
+     100% {
+        property-css
+     }
+}*/
+/* animation: name/nama-animation duration timing-function delay iteration-count direction fill-mode play-state*/
+/* iteration-count mau berapa kali diulang nya */
+/* value iteration-count : angka atau infinite */
+/* direction : normal, reverse, alternate, alternate-reverse */
+/* fill-mode untuk menentukan akhir dari animasi / transisi nya seperti apa */
+/* fill-mode : none, forwards, backwards, both */
+/* play-state untuk menentukan dan mengatur jalan nya animasi */
+/* play-state : running dan paused */
+
+.kotak {
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    animation: animasiKotak 2s ease infinite alternate forwards running;
+}
+
+/* .kotak:hover {
+    animation: animasiKotak 2s ease;
+} */
+
+@keyframes animasiKotak {
+    0% {
+        width: 200px;
+    }
+
+    50% {
+        width: 500px;
+        height: 200px;
+    }
+    
+    100% {
+        width: 500px;
+        height: 500px;
+    }
+}

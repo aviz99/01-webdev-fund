@@ -1,0 +1,23 @@
+[
+    {
+        "nama": "Ali Havizni",
+        "nrp": "201631253",
+        "email": "ahavizni@gmail.com",
+        "jurusan": "Teknik Informatika",
+        "idDosenWali": 1
+    },
+    {
+        "nama": "Nurlailatul Jamilah",
+        "nrp": "202501001",
+        "email": "lala@gmail.com",
+        "jurusan": "Farmasi",
+        "idDosenWali": 2
+    },
+    {
+        "nama": "Indah",
+        "nrp": "202502002",
+        "email": "indah@gmail.com",
+        "jurusan": "Kebidanan",
+        "idDosenWali": 3 
+    }
+]

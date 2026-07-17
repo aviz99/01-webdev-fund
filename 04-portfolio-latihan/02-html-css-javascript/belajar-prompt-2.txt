@@ -1,0 +1,39 @@
+Buatkan portofolio website dalam SATU FILE index.html (tanpa framework, langsung bisa dibuka di browser) untuk seorang junior frontend developer.
+
+PROFIL Ali Havizni:
+- Nama: Ali Havizni
+- Title: Junior Frontend Developer
+- Status: Fresh Graduate
+- Email: ahavizni@gmail.com
+- WhatsApp: +62-851-3560-9926
+- Lokasi: Tangerang Selatan, Indonesia
+- GitHub: https://github.com/aviz99
+- LinkedIn: www.linkedin.com/in/ali-havizni-58996a263
+
+SEMUA SECTION YANG HARUS ADA:
+1. Navbar — fixed di atas, logo inisial nama, navigasi smooth scroll ke setiap section, tombol "Hire Me", responsive hamburger menu untuk mobile
+2. Hero — foto profil bulat dengan spinning gradient border, status dot hijau "Available for Work", animasi floating orbs di background, badge lokasi, nama besar, gradient title posisi/role, 2 CTA buttons (WhatsApp & Email), social media icons
+3. Experience — timeline vertikal berisi pengalaman kerja/proyek (minimal 3-4 item, isi dengan pengalaman kamu sendiri)
+4. Tech Stack — grid teknologi yang kamu kuasai (minimal 8-12 item dengan emoji icon)
+5. Services — 4-6 kartu layanan yang kamu tawarkan (contoh: Web Development, Mobile App, UI Design, dll)
+6. Certificates — kartu sertifikat/pencapaian yang kamu punya (minimal 3-4 item dengan tahun dan penerbit)
+7. Projects — 3 kartu proyek portfolio dengan hover effect, masing-masing berisi: nama proyek, deskripsi singkat, tech stack tags, dan daftar fitur utama
+8. Contact — 3 kartu info kontak (Email, WhatsApp, Lokasi), CTA box "Let's Work Together", social media links
+9. Footer — logo, social icons, copyright
+
+DESIGN REQUIREMENTS:
+- Warna utama: #BE1A1A
+- Warna aksen: #F7D87F
+- Glass morphism cards (backdrop-filter blur, border semi-transparan)
+- Gradient text pada heading (#BE1A1A ke #F7D87F)
+- Floating orbs animasi di hero (3 lingkaran blur bergerak pelan)
+- Spinning gradient border pada foto profil
+- Scroll reveal animasi fade-up menggunakan IntersectionObserver
+- Hover effects pada semua kartu (scale, glow, border color change)
+- Responsive mobile (breakpoint 768px dan 1024px)
+- Custom scrollbar (gradient #BE1A1A ke #F7D87F)
+- Font: Bebas Neue dari Google Fonts
+- Smooth scroll behavior
+- Yellow dot animasi pulse pada status "Available"
+
+OUTPUT: SATU FILE HTML LENGKAP dengan semua CSS di <style> dan semua JS di <script>. Tidak ada file external selain Google Fonts. Langsung bisa dibuka di browser.

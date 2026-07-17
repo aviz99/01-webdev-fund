@@ -1,0 +1,88 @@
+/* em & rem satuan unit value untuk ukuran font, margin, padding dll */
+/* em ukuran akan dikalikan oleh ukuran elemen parent-nya atau pembungkusnya */
+/* rem ukuran akan dikalikan oleh ukuran elemen root-nya */
+/* root = html */
+/* jika kita tidak menentukan ukuran value element parent-nya maka ukuran default nya akan dikalikan 16px */
+/* html {
+    font-size: 10px;
+} */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    text-align: center;
+    background-color: #eee;
+    line-height: 1.6;
+    font-weight: 300;
+    min-height: 2000px;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+.typography {
+    display: flex;
+}
+
+.typography .col {
+    flex: 1;
+    margin: 0 0.5em;
+    padding: 0 0.5em;
+}
+
+/* em awal */
+/* .col-em {
+    font-size: 10px;
+} */
+
+/* .typography {
+    font-size: 10px;
+}
+
+.col-em {
+    font-size: 2em;
+}
+
+.col-em h2 {
+    font-size: 2em;
+}
+
+.col-em p {
+    font-size: 1.5em;
+} */
+/* em akhir */
+
+/* rem awal */
+/* .col-rem {
+    font-size: 10px;
+}
+
+.col-rem h2 {
+    font-size: 2rem;
+}
+
+.col-rem p {
+    font-size: 1.5rem;
+} */
+/* rem akhir */
+
+.btn {
+    display: inline-block;
+    background: #333;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 1em 3em;
+    margin: 0 1.5rem;
+}
+
+.btn-sm {
+    font-size: 0.5em;
+}
+
+.btn-lg {
+    font-size: 2em;
+}

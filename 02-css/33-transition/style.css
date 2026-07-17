@@ -1,0 +1,65 @@
+/* Transition adalah sebuah property CSS3 yang memungkinkan kita dapat mengubah nilai dari property HTML secara halus. */
+/* Transition hanya memiliki 2 keadaan yaitu keadaan awal dan keadaan akhir */
+/* transition: property durasi fungsi delay; */
+/* durasi : s / ms */
+/* property menentukan property apa saja yang akan diberikan transition */
+/* property default nya all */
+/* value property : all, nama-property, none */
+/* non-animatable propertise : font-family, display, position dll */
+/* value fungsi atau timing function */
+/* ease, ease-in, ease-out, ease-in-out, linear, cubic-bezier(w,x,y,z) */
+/* delay memberikan waktu tunggu sebelum kita menjalankan transition */
+/* delay value : s dan ms */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 900px;
+    margin: 10px auto;
+    border: 5px solid black;
+}
+
+.kotak {
+    width: 100px;
+    height: 100px;
+    background-color: salmon;
+    text-align: center;
+    line-height: 100px;
+    margin: 2px 0;
+}
+
+.kotak-1 {
+    transition: all 3s ease;
+}
+
+.kotak-2 {
+    transition: all 3s ease-in;
+}
+
+.kotak-3 {
+    transition: all 3s ease-out;
+}
+
+.kotak-4 {
+    transition: all 3s ease-in-out;
+}
+.kotak-5 {
+    transition: all 3s linear;
+}
+
+.kotak-6 {
+    transition: all 3s cubic-bezier(0.25,-0.39, 1, 0.4);
+}
+
+/* .kotak:hover {
+    transform: rotate(180deg);
+    margin-left: 800px;
+} */
+
+.container:hover .kotak {
+    transform: rotate(720deg);
+    margin-left: 800px;
+    background-color: royalblue;
+}

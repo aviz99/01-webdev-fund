@@ -1,0 +1,23 @@
+/* rgba() red green blue alpha */
+/* hsla() hue saturation lightness alpha */
+/* hsla & rgba untuk memberikan transparansi pada warna */
+/* value alpha 0 - 1 */
+body {
+    background-image: url(bg-2.png);
+}
+
+.satu {
+    width: 300px;
+    height: 300px;
+    background-color: hsla(0, 59%, 41%, 0.5);
+    position: relative;
+}
+
+.dua {
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    position: absolute;
+    right: -50px;
+    bottom: -50px;
+}

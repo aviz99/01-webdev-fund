@@ -1,0 +1,112 @@
+/* CSS Layout - Flexbox ( Flexible Box Module ) */
+/* Flexbox adalah Model Layout 1 dimensi yang dapat mengatur jarak dan penjajaran antar item dalam sebuah container */
+/* Jika kita menggunakan flexbox memungkinkan kita untuk mengatur sebuah element CSS hanya 1 dimensi pada saat tertentu antara baris ( row ) atau kolom ( column ) tidak bisa keduanya sekaligus. */
+/* istilah - istilah pada Flexbox */
+/* wadah atau pembungkus atau element parent = container */
+/* element - element didalamnya atau element childs = item / items */
+/* main axis = ketika kita set element element atau items nya sejajar secara horizontal */
+/* cross axis = ketika kita set element element atau items nya sejajar secara vertikal */
+/* main size = ukuran dari containernya */
+/* cross size = ukuran dari columnnya */
+/* main start & main end = untuk menentukan awal & akhir dari sebuah element nya atau items secara horizontal */
+/* cross start & cross end = untuk menentukan awal & akhir dari sebuah element nya atau items secara vertikal */
+/* property pada container */
+/* display: flex atau inline-flex; */
+/* flex-direction untuk mengatur arah dari sebuah items didalamnya */
+/* flex-direction: row | row-reverse | column | column-reverse; */
+/* flex-wrap untuk mengatur ketika items sudah tidak muat lagi didalam baris containernya */
+/* flex-wrap: nowrap | wrap | wrap-reverse; */
+/* justify-content untuk mengatur kesejajaran items didalam container secara horizontal */
+/* justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly; */
+/* align-items untuk mengatur kesejajaran items didalam container secara vertikal */
+/* align-items: flex-start | flex-end | center | stretch | baseline; */
+/* baseline mengatur content didalam items nya */
+/* align-content untuk mengatur kesejajaran items didalam container tetapi items tersebut bisa diatur ketika items nya lebih dari 1 baris */
+/* align-content: flex-start | flex-end | center | space-between | space-around */
+/* property pada items nya */
+/* order untuk mengatur urutan dari items nya */
+/* order : value; */
+/* order sama seperti index yaitu urutannya dimulai dari 0 */
+/* flex-grow atau flex untuk mengatur ukuran dari items nya */
+/* flex-grow: value; or flex: value; */
+/* align-self untuk mengatur kesejajaran items nya tetapi hanya 1 item saja  */
+/* align-self : auto | flex-start | flex-end | center | baseline | stretch */
+.container {
+    width: 600px;
+    height: 150px;
+    border: 5px solid #333;
+    margin: 30px auto;
+    padding: 5px;
+    box-sizing: border-box;
+    display: flex;
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column; */
+    /* flex-direction: column-reverse; */
+    /* flex-direction: row; */
+    /* flex-wrap: wrap; */
+    /* justify-content: flex-end; */
+    /* justify-content: center; */
+    /* justify-content: space-between; */
+    /* justify-content: space-around; */
+    /* justify-content: space-evenly; */
+    /* justify-content: flex-start; */
+    /* align-items: flex-end; */
+    /* align-items: center; */
+    align-items: flex-start;
+    /* align-items: stretch; */
+    /* align-items: baseline; */
+    /* flex-wrap: wrap; */
+    /* align-content: flex-end; */
+    /* align-content: center; */
+    /* align-content: space-between; */
+    /* align-content: space-around; */
+    /* align-content: space-evenly; */
+    /* align-content: flex-start; */
+    /* align-content: safe; */
+}
+
+/* .container::after {
+    content: '';
+    display: block;
+    clear: both;
+} */
+
+.container div {
+    /* width: 120px;
+    height: 120px; */
+    background-color: lightblue;
+    /* float: left; */
+    margin: 2px;
+    flex: 1;
+}
+
+/* .container div.tiga {
+    font-size: 60px;
+}
+
+.container div.empat {
+    font-size: 100px;
+} */
+
+/* .satu {
+    order: 3;
+}
+
+.dua {
+    order: 4;
+}
+
+.tiga {
+    order: 2;
+}
+
+.empat {
+    order: 1;
+} */
+
+.container div.dua {
+    flex: 3;
+    /* align-self: center; */
+    /* align-self: flex-start; */
+    align-self: flex-end;
+}

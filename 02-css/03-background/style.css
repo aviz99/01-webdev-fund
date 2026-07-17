@@ -1,0 +1,9 @@
+body {
+    /* background-color: lightblue; */
+    /* background-image: url(img/tree.png); */
+    /* background-repeat: repeat-y; */
+    /* background-repeat: repeat-x; */
+    /* background-repeat: no-repeat; */
+    /* background-position: bottom center; */
+    background: url(img/tree.png) lightblue no-repeat top right;
+}

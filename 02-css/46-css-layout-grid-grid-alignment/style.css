@@ -1,0 +1,142 @@
+/* CSS Layouting Grid Systems - Grid Alignment */
+/* justify-items untuk mensejajarkan sebuah items pada grid secara horizontal */
+/* justify-items: start | end | center | stretch; */
+/* align-items untuk mensejajarkan sebuah items pada grid secara vertikal*/
+/* align-items: start | end | center | stretch; */
+/* place-items adalah shorthand untuk menulis justify-items & align-items dalam 1 deklarasi. */
+/* place-items: align-items justify-items; */
+/* justify-content mengatur posisi seluruh grid container pada sumbu horizontal. Ini bisa dilakukan ketika ukuran total grid lebih kecil dari ukuran containernya, bisasa nya grid items nya menggunakan ukuran yang fixed ( px ).*/
+/* justify-content: start | center | end | stretch | space-around | space-between | space-evenly; */
+/* align-content mengatur posisi seluruh grid container pada sumbu vertikal. Ini bisa dilakukan ketika ukuran total grid lebih kecil dari ukuran containernya, bisasa nya grid items nya menggunakan ukuran yang fixed ( px ).*/
+/* align-content: start | center | end | stretch | space-around | space-between | space-evenly; */
+/* align-content harus memiliki height di container nya */
+/* place-content adalah shorthand untuk menulis justify-content & align-content dalam 1 deklarasi. */
+/* place-content: align-content justify-content; */
+
+html,
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #ddd;
+}
+
+.container {
+    width: 80%;
+    height: 500px;
+    margin: auto;
+    display: grid;
+    /* grid-template-rows: 130px 130px 130px;
+    grid-template-columns: 1fr 1fr 1fr; */
+    grid-template-columns: 120px 180px 120px;
+    grid-template-rows: 80px 80px;
+    gap: 5px;
+    /* justify-items: center; */
+    /* justify-items: end; */
+    /* justify-items: stretch; */
+    /* justify-items: start; */
+    /* align-items: center; */
+    /* align-items: end; */
+    /* align-items: start; */
+    /* align-items: stretch; */
+    /* place-items: center; */
+    /* place-items: end; */
+    /* place-items: start; */
+    /* place-items: stretch; */
+    /* place-items: start center; */
+    /* place-items: start end; */
+    /* place-items: start stretch; */
+    /* place-items: center start; */
+    /* place-items: center end; */
+    /* place-items: center stretch; */
+    /* place-items: end start; */
+    /* place-items: end center; */
+    /* place-items: end stretch; */
+    /* place-items: stretch start; */
+    /* place-items: stretch center; */
+    /* place-items: stretch end; */
+    /* justify-content: center; */
+    /* justify-content: end; */
+    /* justify-content: start; */
+    /* justify-content: stretch; */
+    /* justify-content: space-around; */
+    /* justify-content: space-between; */
+    /* justify-content: space-evenly; */
+    /* align-content: center; */
+    /* align-content: end; */
+    /* align-content: start; */
+    /* align-content: stretch; */
+    /* align-content: space-around; */
+    /* align-content: space-between; */
+    /* align-content: space-evenly; */
+    /* place-content: center; */
+    /* place-content: end; */
+    /* place-content: start; */
+    /* place-content: stretch; */
+    /* place-content: space-around; */
+    /* place-content: space-between; */
+    /* place-content: space-evenly; */
+    /* place-content: start center; */
+    /* place-content: start end; */
+    /* place-content: start stretch; */
+    /* place-content: start space-around; */
+    /* place-content: start space-between; */
+    /* place-content: start space-evenly; */
+    /* place-content: center start; */
+    /* place-content: center end; */
+    /* place-content: center stretch; */
+    /* place-content: center space-around; */
+    /* place-content: center space-between; */
+    /* place-content: center space-evenly; */
+    /* place-content: end start; */
+    /* place-content: end center; */
+    /* place-content: end stretch; */
+    /* place-content: end space-around; */
+    /* place-content: end space-between; */
+    /* place-content: end space-evenly; */
+    /* place-content: space-around start; */
+    /* place-content: space-around center; */
+    /* place-content: space-around end; */
+    /* place-content: space-around space-between; */
+    /* place-content: space-around space-evenly; */
+    /* place-content: space-between start; */
+    /* place-content: space-between center; */
+    /* place-content: space-between end; */
+    /* place-content: space-between space-around; */
+    /* place-content: space-between space-evenly; */
+    /* place-content: space-evenly start; */
+    /* place-content: space-evenly center; */
+    /* place-content: space-evenly end; */
+    /* place-content: space-evenly space-around; */
+    place-content: space-evenly space-between;
+}
+
+.items {
+    /* border: 5px solid black; */
+    /* height: 100px;
+    width: 150px; */
+    width: 100px;
+    height: 50px;
+    border: 3px solid black;
+    background-color: lightskyblue;
+}
+
+/* .items.i1,
+.items.i4,
+.items.i7 { */
+    /* width: 130px; */
+    /* height: 100px;
+} */
+
+/* .items.i2,
+.items.i5,
+.items.i8 { */
+    /* width: 80px;  */
+    /* height: 50px; 
+} */
+
+/* .items.i3,
+.items.i6,
+.items.i9 { */
+    /* width: 170px;  */
+    /* height: 80px;
+} */

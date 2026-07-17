@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1, h2 {
+    color: yellow;
+}
+
+ul li a {
+    color: red;
+}
+
+ol li a {
+    color: green;
+}
+
+#p1 {
+    color: orange;
+}
+
+.p2 {
+    color: brown;
+}
+
+.cetak-tebal {
+    font-weight: bolder;
+}
+
+p.cetak-tebal {
+    font-size: 30px;
+}

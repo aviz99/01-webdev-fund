@@ -1,0 +1,69 @@
+/* CSS Layouting Grid Systems - Grid Template Area & Grid Gap */
+/* grid-template-area adalah sebuah properi Grid CSS untuk mendefinisikan sbuah grid template menggunakan nama dari area yang ditulis pada property grid-area pada item. */
+/* grid-template-areas: "nama-area" | none | "."
+                        "nama-area nama-area"; */
+/* grid-template adalah shorthand dari grid-template-rows, grid-template-columns & grid-template-areas */
+/* grid-template: grid-template-rows | grid-template-areas / grid-template-columns; */
+html,
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #ddd;
+}
+
+.container {
+    width: 80%;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:
+        "header header header"
+        "sidebar sidebar sidebar"
+        "content content content"
+        "footer footer footer";
+}
+
+.items {
+    width: 100%;
+    background-color: rgb(255, 255, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+    box-sizing: border-box;
+}
+
+/* .items:nth-child(even) {
+    background-color: green;
+} */
+
+.header {
+    grid-area: header;
+    background-color: salmon;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: blue;
+}
+
+.content {
+    grid-area: content;
+    background-color: orange;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: rgb(122, 116, 116);
+}
+
+/* Responsive Breakpoint */
+@media screen and (min-width: 576px) {
+    .container {
+        grid-template-areas:
+            "header header header"
+            "sidebar content content"
+            "sidebar content content"
+            "footer footer footer";
+}
+}
